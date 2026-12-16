@@ -1026,12 +1026,12 @@ $(function () {
 	});
 });
 
-var aerial = new L.tileLayer('http://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+var aerial = new L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
     attribution: '<a href="mailto:levi.westerveld@gmail.com">Levi Westerveld</a> - <a href="http://140.112.64.66/website/wenlab/">NTU Lab for Geospatial Computational Science</a> - <a href="http://www.geog.ntu.edu.tw/tw/">NTU Geography Department</a> - <a href="http://www.psc.ntu.edu.tw/">NTU Population and Gender Studies Center</a>',
     maxZoom: 11,
     minZoom: 6
 }); 
-var aerial2 = new L.tileLayer('http://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+var aerial2 = new L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
     attribution: '<a href="mailto:levi.westerveld@gmail.com">Levi Westerveld</a> - <a href="http://140.112.64.66/website/wenlab/">NTU Lab for Geospatial Computational Science</a> - <a href="http://www.geog.ntu.edu.tw/tw/">NTU Geography Department</a> - <a href="http://www.psc.ntu.edu.tw/">NTU Population and Gender Studies Center</a>',
     maxZoom: 11,
     minZoom: 6
